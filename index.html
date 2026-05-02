@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Harga Barang</title>
+    <style>
+        body { font-family: sans-serif; background-color: #f4f7f6; margin: 0; padding: 20px; }
+        .container { max-width: 1200px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h2 { color: #2c3e50; text-align: center; }
+        .table-responsive { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; font-size: 14px; }
+        th, td { padding: 12px 15px; border: 1px solid #ddd; text-align: left; }
+        th { background-color: #34495e; color: white; white-space: nowrap; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        .merk-header { background-color: #ecf0f1; font-weight: bold; font-size: 16px; color: #2980b9; }
+        .price { font-weight: bold; color: #c0392b; white-space: nowrap; }
+        .stock-out { color: red; font-weight: bold; }
+        
+        @media screen and (max-width: 600px) {
+            table { font-size: 12px; }
+            th, td { padding: 8px 5px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>Daftar Harga & Stok Barang</h2>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>Merk</th>
+                    <th>Kode Barang</th>
+                    <th>Ukuran</th>
+                    <th>Blade</th>
+                    <th>Watt</th>
+                    <th>Volt</th>
+                    <th>CMH</th>
+                    <th>Stock</th>
+                    <th>Harga Jual</th>
+                </tr>
+            </thead>
+            <tbody>
+
+                <tr>
+                    <td>BREEZE</td>
+                    <td>CFHV-B1804MB/1-SV5-TZ-HF</td>
+                    <td>1.88</td>
+                    <td>5</td>
+                    <td>400</td>
+                    <td>220</td>
+                    <td>162,000</td>
+                    <td >56</td>
+                    <td class="price">Rp 12,700,000</td>
+                </tr>
+                <tr>
+                    <td>BREEZE</td>
+                    <td>CFHV-B2104MB/1-SV5-TZ-HF</td>
+                    <td>2.1</td>
+                    <td>5</td>
+                    <td>400</td>
+                    <td>220</td>
+                    <td>180,000</td>
+                    <td >18</td>
+                    <td class="price">Rp 14,300,000</td>
+                </tr>
+                <tr>
+                    <td>BREEZE</td>
+                    <td>CFHV-B2404MB/1-SV5-TZ-HF</td>
+                    <td>2.48</td>
+                    <td>5</td>
+                    <td>400</td>
+                    <td>220</td>
+                    <td>210,000</td>
+                    <td >35</td>
+                    <td class="price">Rp 15,200,000</td>
+                </tr>
+                <tr>
+                    <td>BREEZE</td>
+                    <td>CFHV-B3004MB/1-SV5-TZ-HF</td>
+                    <td>3.08</td>
+                    <td>5</td>
+                    <td>400</td>
+                    <td>220</td>
+                    <td>270,000</td>
+                    <td >26</td>
+                    <td class="price">Rp 16,100,000</td>
+                </tr>
+                <tr>
+                    <td>BREEZE</td>
+                    <td>CFHV-B3604MB/1-SV5-TZ-HF</td>
+                    <td>3.68</td>
+                    <td>5</td>
+                    <td>400</td>
+                    <td>220</td>
+                    <td>330,000</td>
+                    <td >13</td>
+                    <td class="price">Rp 17,100,000</td>
+                </tr>
+                <tr>
+                    <td>BREEZE</td>
+                    <td>CFHV-B4207MB/1-SV6-TZ-HF</td>
+                    <td>4.28</td>
+                    <td>6</td>
+                    <td>400</td>
+                    <td>220</td>
+                    <td>420,000</td>
+                    <td >99</td>
+                    <td class="price">Rp 21,200,000</td>
+                </tr>
+                <tr>
+                    <td>BREEZE</td>
+                    <td>CFHV-B5209MB/1-SV6-TZ-HF</td>
+                    <td>5.2</td>
+                    <td>6</td>
+                    <td>900</td>
+                    <td>220</td>
+                    <td>600,000</td>
+                    <td >35</td>
+                    <td class="price">Rp 25,700,000</td>
+                </tr>
+                <tr>
+                    <td>BREEZE</td>
+                    <td>CFHV-B7315MB/1-SV6-TZ-HF</td>
+                    <td>7.32</td>
+                    <td>6</td>
+                    <td>1500</td>
+                    <td>220</td>
+                    <td>840,000</td>
+                    <td >51</td>
+                    <td class="price">Rp 30,700,000</td>
+                </tr>
+                <tr>
+                    <td>CKE</td>
+                    <td>CFHV-DS-A1880M-WY</td>
+                    <td>1.88</td>
+                    <td>5</td>
+                    <td>400</td>
+                    <td>220</td>
+                    <td>69,600</td>
+                    <td >19</td>
+                    <td class="price">Rp 14,400,000</td>
+                </tr>
+                <tr>
+                    <td>CKE</td>
+                    <td>CFHV-DS-A2100M-WY</td>
+                    <td>2.1</td>
+                    <td>5</td>
+                    <td>220</td>
+                    <td>220</td>
+                    <td>150,000</td>
+                    <td >20</td>
+                    <td class="price">Rp 16,200,000</td>
+                </tr>
+                <tr>
+                    <td>CKE</td>
+                    <td>CFHV-DS-A2480M-WY</td>
+                    <td>2.48</td>
+                    <td>5</td>
+                    <td>500</td>
+                    <td>220</td>
+                    <td>84,000</td>
+                    <td >38</td>
+                    <td class="price">Rp 17,300,000</td>
+                </tr>
+                <tr>
+                    <td>CKE</td>
+                    <td>CFHV-DS-A3080M-WY</td>
+                    <td>3.08</td>
+                    <td>5</td>
+                    <td>500</td>
+                    <td>220</td>
+                    <td>168,000</td>
+                    <td >6</td>
+                    <td class="price">Rp 18,300,000</td>
+                </tr>
+                <tr>
+                    <td>CKE</td>
+                    <td>CFHV-DS-A3680M-WY</td>
+                    <td>3.68</td>
+                    <td>5</td>
+                    <td>500</td>
+                    <td>220</td>
+                    <td>199,560</td>
+                    <td >17</td>
+                    <td class="price">Rp 19,400,000</td>
+                </tr>
+                <tr>
+                    <td>CKE</td>
+                    <td>CFHV-DS-A4280M-WY</td>
+                    <td>4.28</td>
+                    <td>5</td>
+                    <td>750</td>
+                    <td>220</td>
+                    <td>234,000</td>
+                    <td >75</td>
+                    <td class="price">Rp 24,100,000</td>
+                </tr>
+                <tr>
+                    <td>CKE</td>
+                    <td>CFHV-DS-A4880M-0.75KW-WY</td>
+                    <td>4.88</td>
+                    <td>5</td>
+                    <td>750</td>
+                    <td>220</td>
+                    <td>270,000</td>
+                    <td >13</td>
+                    <td class="price">Rp 26,400,000</td>
+                </tr>
+                <tr>
+                    <td>CKE</td>
+                    <td>CFHV-DS-A4880M-WY</td>
+                    <td>4.88</td>
+                    <td>5</td>
+                    <td>800</td>
+                    <td>220</td>
+                    <td>640,500</td>
+                    <td class="stock-out">0</td>
+                    <td class="price">Rp 39,200,000</td>
+                </tr>
+                <tr>
+                    <td>CKE</td>
+                    <td>CFHV-DS-A6120M-WY</td>
+                    <td>6.12</td>
+                    <td>6</td>
+                    <td>1400</td>
+                    <td>220</td>
+                    <td>762,000</td>
+                    <td >16</td>
+                    <td class="price">Rp 52,100,000</td>
+                </tr>
+                <tr>
+                    <td>CKE</td>
+                    <td>CFHV-DS-A7320M-WY</td>
+                    <td>7.32</td>
+                    <td>6</td>
+                    <td>1400</td>
+                    <td>220</td>
+                    <td>894,000</td>
+                    <td >2</td>
+                    <td class="price">Rp 55,200,000</td>
+                </tr>
+                <tr>
+                    <td>CKE</td>
+                    <td>CFHV-DS-B730M-WY</td>
+                    <td>7.32</td>
+                    <td>6</td>
+                    <td>1500</td>
+                    <td>380</td>
+                    <td>791,100</td>
+                    <td >11</td>
+                    <td class="price">Rp 69,600,000</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+</body>
+</html>
